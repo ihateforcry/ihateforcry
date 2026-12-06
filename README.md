@@ -1,16 +1,16 @@
-## Hi there 👋
+ihateforcry
 
-<!--
-**ihateforcry/ihateforcry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Different by design.
 
-Here are some ideas to get you started:
+We build, experiment, and explore technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our focus:
+
+- Software Development
+- Technology
+- Digital Experiences
+- Open Source
+
+We believe in originality, simplicity, and continuous innovation.
+
+We build what comes next.
